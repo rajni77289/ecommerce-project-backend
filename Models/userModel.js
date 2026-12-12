@@ -36,7 +36,23 @@ const userSchema = new mongoose.Schema(
         type:mongoose.Schema.Types.ObjectId,
         ref:"Product"
       }
-    ]
+    ],
+    addresses: [
+  {
+    type: {
+      type: String,
+      default: "Home"
+    },
+    address: {
+      type: String,
+      required: true
+    },
+    isDefault: {
+      type: Boolean,
+      default: false
+    }
+  }
+],
   },
   {
     timestamps: true,
