@@ -28,8 +28,8 @@ const upload = multer({
 // ==============================================
 
 var corsOptions={
-  origin:['https://ecommerce-project-frontend-eta.vercel.app', '  http://localhost:5173/',
-    'https://ecommerce-project-admin-henna.vercel.app/'
+  origin:['https://ecommerce-project-frontend-eta.vercel.app', '  http://localhost:5173',
+    'https://ecommerce-project-admin-henna.vercel.app'
   ],
     optionsSuccessStatus: 200
 }
