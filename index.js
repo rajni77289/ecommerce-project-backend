@@ -36,7 +36,8 @@ var corsOptions={
 app.use(cors());
 app.use(express.json());
 
-app.use("/uploadimage",express.static(path.join("uploads")))
+// app.use("/uploadimage",express.static(path.join("uploads")))
+app.use("/uploadimage", express.static(path.join(__dirname, "public", "uploadimage")));
 // Route call user:-
 app.use("/api/auth",authRoutes);
 // product call:--
